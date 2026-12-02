@@ -192,6 +192,7 @@ body {
     gap: 8px 40px;
     margin-top: 20px;
     margin-bottom: 40px;
+    border: 5px solid red;
 }
 
 .oar-grid div {
