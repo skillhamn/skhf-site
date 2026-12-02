@@ -189,15 +189,12 @@ body {
 .oar-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 8px 40px;
-    margin-top: 20px;
-    margin-bottom: 40px;
-    border: 5px solid red;
+    gap: 40px;
+    margin: 20px 0 40px;
 }
 
-.oar-grid div {
-    padding: 8px 0;
-    border-bottom: 1px solid #ececec;
+.oar-grid > div > div {
+    padding: 4px 0;
     line-height: 1.5;
 }
 
